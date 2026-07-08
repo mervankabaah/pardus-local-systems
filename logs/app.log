@@ -1,0 +1,67 @@
+2026-07-08 12:04:13,215 - NetShareApp - INFO - config.json bulunamadı. Yeni oluşturulacak.
+2026-07-08 12:04:13,336 - NetShareApp - INFO - Uygulama başlatılıyor...
+2026-07-08 12:04:13,340 - NetShareApp - INFO - Setup penceresi başlatıldı.
+2026-07-08 12:04:25,608 - NetShareApp - INFO - Ayarlar config.json dosyasına kaydedildi.
+2026-07-08 12:04:25,608 - NetShareApp - INFO - Ayarlar config.json dosyasına kaydedildi.
+2026-07-08 12:04:25,613 - NetShareApp - INFO - Ayarlar config.json dosyasına kaydedildi.
+2026-07-08 12:04:25,613 - NetShareApp - INFO - Ayarlar config.json dosyasına kaydedildi.
+2026-07-08 12:04:25,613 - NetShareApp - INFO - Ayarlar config.json dosyasına kaydedildi.
+2026-07-08 12:04:25,613 - NetShareApp - INFO - Bilgisayar adı kaydedildi: Pardus dell
+2026-07-08 12:04:26,919 - NetShareApp - INFO - Hoş geldiniz, Pardus dell. Ana servisler başlatılıyor...
+2026-07-08 12:04:35,853 - NetShareApp - INFO - Uygulama başlatılıyor...
+2026-07-08 12:04:35,854 - NetShareApp - INFO - Hoş geldiniz, Pardus dell. Ana servisler başlatılıyor...
+2026-07-08 12:08:22,863 - NetShareApp - INFO - Uygulama başlatılıyor...
+2026-07-08 12:08:22,863 - NetShareApp - INFO - Hoş geldiniz, Pardus dell.
+2026-07-08 12:08:24,529 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:08:24,530 - NetShareApp - INFO - Ağ taraması başlatıldı. Cihazlar aranıyor...
+2026-07-08 12:08:24,530 - NetShareApp - INFO - Servisler çalışıyor. Çıkmak için Ctrl+C'ye basın.
+2026-07-08 12:08:29,531 - NetShareApp - INFO - Henüz başka cihaz bulunamadı. Bekleniyor...
+2026-07-08 12:08:34,274 - NetShareApp - INFO - Kapatma isteği alındı (Ctrl+C).
+2026-07-08 12:08:34,527 - NetShareApp - INFO - Ağ keşif servisi durduruldu.
+2026-07-08 12:13:28,962 - NetShareApp - INFO - Hoş geldiniz, Pardus dell.
+2026-07-08 12:13:30,620 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:13:30,620 - NetShareApp - INFO - Ağ taraması başlatıldı. Cihazlar aranıyor...
+2026-07-08 12:13:30,629 - NetShareApp - INFO - Yeni TLS sertifikası ve anahtarı oluşturuluyor...
+2026-07-08 12:13:30,644 - NetShareApp - INFO - TLS Sertifikaları başarıyla oluşturuldu.
+2026-07-08 12:13:30,647 - NetShareApp - INFO - Güvenli (TLS) Sunucu dinliyor: ('0.0.0.0', 24800)
+2026-07-08 12:13:46,249 - NetShareApp - INFO - Ağ keşif servisi durduruldu.
+2026-07-08 12:15:04,224 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:15:04,225 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:15:04,236 - NetShareApp - INFO - Güvenli (TLS) Sunucu dinliyor: ('0.0.0.0', 24800)
+2026-07-08 12:15:17,639 - NetShareApp - INFO - Ağ keşif servisi durduruldu.
+2026-07-08 12:18:01,435 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:18:01,436 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:19:15,205 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:19:15,206 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:19:15,212 - NetShareApp - INFO - Fare dinleyicisi başlatıldı. Çözünürlük: 1920x1080
+2026-07-08 12:19:15,225 - NetShareApp - INFO - Ağ Çekirdeği Dinliyor: 24800
+2026-07-08 12:19:23,138 - NetShareApp - INFO - Ağ keşif servisi durduruldu.
+2026-07-08 12:26:00,509 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:26:00,509 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:27:05,125 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:27:05,125 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:27:05,191 - NetShareApp - INFO - Pano (Clipboard) senkronizasyonu başlatıldı.
+2026-07-08 12:27:05,195 - NetShareApp - INFO - Fare dinleyicisi başlatıldı. Çözünürlük: 1920x1080
+2026-07-08 12:27:05,209 - NetShareApp - INFO - Ağ Çekirdeği Dinliyor: 24800
+2026-07-08 12:27:15,243 - NetShareApp - INFO - Ağ keşif servisi durduruldu.
+2026-07-08 12:32:35,440 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:32:35,441 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:32:35,493 - NetShareApp - INFO - Pano (Clipboard) senkronizasyonu başlatıldı.
+2026-07-08 12:32:35,498 - NetShareApp - INFO - Fare dinleyicisi başlatıldı. Çözünürlük: 1920x1080
+2026-07-08 12:32:35,514 - NetShareApp - INFO - Ağ Çekirdeği Dinliyor: 24800
+2026-07-08 12:32:40,118 - NetShareApp - INFO - Ağ keşif servisi durduruldu.
+2026-07-08 12:37:52,455 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:37:52,456 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:37:52,499 - NetShareApp - INFO - Pano (Clipboard) senkronizasyonu başlatıldı.
+2026-07-08 12:37:52,503 - NetShareApp - INFO - Fare dinleyicisi başlatıldı. Çözünürlük: 1920x1080
+2026-07-08 12:37:52,527 - NetShareApp - INFO - Ağ Çekirdeği Dinliyor: 24800
+2026-07-08 12:41:37,146 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 12:41:37,147 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 12:41:37,152 - NetShareApp - INFO - Pano (Clipboard) senkronizasyonu başlatıldı (Native Qt).
+2026-07-08 12:41:37,155 - NetShareApp - INFO - Fare dinleyicisi başlatıldı. Çözünürlük: 1920x1080
+2026-07-08 12:41:37,172 - NetShareApp - INFO - Ağ Çekirdeği Dinliyor: 24800
+2026-07-08 10:37:08,837 - NetShareApp - INFO - Yayın başlatıldı: Pardus dell [192.168.0.15:24800]
+2026-07-08 10:37:08,839 - NetShareApp - INFO - Ağ taraması başlatıldı.
+2026-07-08 10:37:08,842 - NetShareApp - INFO - Pano (Clipboard) senkronizasyonu başlatıldı (Native Qt).
+2026-07-08 10:37:08,842 - NetShareApp - INFO - Fare dinleyicisi baslatildi. Cozunurluk: 1920x1080
+2026-07-08 10:37:09,000 - NetShareApp - INFO - Ag cekirdegi dinliyor: 24800
